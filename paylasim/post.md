@@ -10,6 +10,6 @@ Araştırmam beni Y Combinator'ın W26 dönemine kabul edilen EigenPal'e götür
 
 Projeyi Antigravity ile geliştirdim. Süreçte en çok öğreten kısım, arayüzü çıkarmaktan çok dönen sonuçları fişteki değerlerle tek tek doğrulamak, sunucu loglarından gerçek hatayı (503 yoğunluk) yakalamak ve modeli tahmin yapmamaya zorlamaktı.
 
-🎥 Tanıtım videosu: [YOUTUBE_LINKI]
+🎥 Tanıtım videosu: https://youtube.com/shorts/2DJrSVd6x2o
 💻 Kaynak kod: https://github.com/SHdikici/fisoku
 🌐 Hemen dene: https://fisoku.vercel.app
