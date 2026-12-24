@@ -15,7 +15,7 @@ Bu kısa videoda kurgusal bir örnek fiş üzerinden:
 Not: Videodaki fiş tamamen kurgusaldır, gerçek kişisel veri içermez.
 Araç Antigravity ile geliştirilmiştir.
 
-Kaynak kod: [GITHUB_LINKI]
-Canlı demo: [CANLI_SITE_LINKI]
+Kaynak kod: https://github.com/SHdikici/fisoku
+Canlı demo: https://fisoku.vercel.app
 
 #yapayzeka #nextjs #gemini #ycombinator #belgeisleme #yazilim #shorts
